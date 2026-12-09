@@ -1,3 +1,4 @@
+
 import { useEffect, useMemo, useRef, useState } from "react";
 
 export function useLiveStocks(symbols) {
@@ -6,9 +7,7 @@ export function useLiveStocks(symbols) {
   const socketsRef = useRef({});
 
   const wsBaseUrl = useMemo(() => {
-    const protocol = window.location.protocol === "https:" ? "wss" : "ws";
-    const host = window.location.hostname || "127.0.0.1";
-    return `${protocol}://${host}:8000/ws`;
+    return import.meta.env.VITE_WS_URL || "ws://127.0.0.1:8000/ws";
   }, []);
 
   useEffect(() => {
