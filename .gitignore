@@ -48,3 +48,5 @@ backend/venv/
 ai-service/.venv/
 server/.env
 frontend/.env
+# AI Service Virtual Environment
+ai-service/myenv/
