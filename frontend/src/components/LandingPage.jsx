@@ -6,7 +6,7 @@ export default function LandingPage({ onOpenLogin, onOpenRegister }) {
           <span className="brand-dot" />
           <div>
             <p className="brand-eyebrow">AI Assisted Trading</p>
-            <h1>TradeLab Sim</h1>
+            <h1>AI Based Trading System</h1>
           </div>
         </div>
 
